@@ -3,6 +3,7 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
+BabyRu
 Championat
 Chatujme.cz
 Codolio
@@ -18,7 +19,6 @@ Kongregate
 Linktree
 LushStories
 Memrise
-Minecraft
 ObservableHQ
 Odysee
 OurDJTalk
@@ -42,6 +42,7 @@ authorSTREAM
 dailykos
 fixya
 hunting
+igromania
 interpals
 mercadolivre
 opennet
