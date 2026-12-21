@@ -8,11 +8,11 @@ Championat
 Chatujme.cz
 Codolio
 Cracked Forum
+DeviantArt
 Discord.bio
+Eintracht Frankfurt Forum
 GaiaOnline
-GeeksforGeeks
 Hashnode
-Houzz
 Hubski
 Instapaper
 Kongregate
@@ -21,7 +21,6 @@ LushStories
 Memrise
 ObservableHQ
 Odysee
-OurDJTalk
 PCGamer
 Rarible
 Realmeye
@@ -34,6 +33,7 @@ SlideShare
 Spotify
 Trakt
 TryHackMe
+Velog
 Velomania
 Vero
 Wikipedia
