@@ -1,8 +1,10 @@
+APClips
 Airliners
 AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
+BabyRu
 Blogger
 Championat
 Chatujme.cz
@@ -19,6 +21,7 @@ Kongregate
 Linktree
 LushStories
 Memrise
+Minecraft
 ObservableHQ
 Odysee
 PCGamer
@@ -45,5 +48,5 @@ igromania
 interpals
 mercadolivre
 opennet
-phpRU
 social.tchncs.de
+xHamster
