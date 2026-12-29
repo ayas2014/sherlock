@@ -5,24 +5,22 @@ Apple Discussions
 Archive.org
 Championat
 Chatujme.cz
+Codecademy
 Codolio
 Cracked Forum
+DeviantArt
 Discord.bio
 GaiaOnline
 GeeksforGeeks
-HackerOne
 Hashnode
-Houzz
 Hubski
 Instapaper
 Kongregate
 Linktree
-LushStories
 Memrise
 Minecraft
 ObservableHQ
 Odysee
-OurDJTalk
 PCGamer
 Rarible
 Realmeye
@@ -47,5 +45,4 @@ igromania
 interpals
 mercadolivre
 opennet
-phpRU
 social.tchncs.de
