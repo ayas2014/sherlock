@@ -1,9 +1,9 @@
+APClips
 Airliners
 AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
-Blogger
 Championat
 Chatujme.cz
 Codecademy
@@ -19,7 +19,6 @@ Hubski
 Instapaper
 Kongregate
 Linktree
-LushStories
 Memrise
 ObservableHQ
 Odysee
@@ -33,7 +32,6 @@ Scribd
 Shelf
 SlideShare
 Spotify
-Trakt
 TryHackMe
 Velomania
 Vero
@@ -47,5 +45,4 @@ igromania
 interpals
 mercadolivre
 opennet
-phpRU
 social.tchncs.de
