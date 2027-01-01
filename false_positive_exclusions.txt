@@ -1,9 +1,9 @@
-APClips
 Airliners
 AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
+BabyRu
 Championat
 Chatujme.cz
 Codecademy
@@ -13,13 +13,15 @@ DMOJ
 DeviantArt
 Discord.bio
 GaiaOnline
-GeeksforGeeks
 Hashnode
 Hubski
 Instapaper
+Itch.io
 Kongregate
 Linktree
+LushStories
 Memrise
+Minecraft
 ObservableHQ
 Odysee
 PCGamer
@@ -32,6 +34,7 @@ Scribd
 Shelf
 SlideShare
 Spotify
+Trakt
 TryHackMe
 Velomania
 Vero
@@ -45,4 +48,5 @@ igromania
 interpals
 mercadolivre
 opennet
+phpRU
 social.tchncs.de
